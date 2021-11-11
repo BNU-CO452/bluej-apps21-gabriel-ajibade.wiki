@@ -3,7 +3,7 @@
 [Late Catchup](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Catchup)
 ### 2021 Apps Requirements
 [App21-01-Enrolments](https://github.com/BNU-CO452/bluej-apps21-gabriel-ajibade/wiki/App-211)     
-[App21-02-Grades](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App212-Grades)     
+[App21-02-Grades](https://github.com/BNU-CO452/bluej-apps21-gabriel-ajibade/wiki/App212-Grades)     
 [App21-03-Products](https://github.com/BNU-CO452/BlueJ-Apps/wiki/app213-products)     
 [App21-04-Stock](https://github.com/BNU-CO452/BlueJ-Apps/wiki/app214-stock)    
 [App21-05-Songs](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App21-05-Songs)      
