@@ -85,11 +85,17 @@ The tests can be completed using the BlueJ object-bench and some test code.  The
 The text file should be stored in the repository, and a link to that file added here.
 
 [Link to the Terminal Window Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-gabriel-ajibade/blob/master/app212-grades/tests/t01.txt)
+
 ![Test Stage 1](https://github.com/BNU-CO452/bluej-apps21-gabriel-ajibade/blob/master/app212-grades/tests/t01.PNG)
+
 [Link to the Terminal Window Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-gabriel-ajibade/blob/master/app212-grades/tests/t02.txt)
-![Test Stage 2]https://github.com/BNU-CO452/bluej-apps21-gabriel-ajibade/blob/master/app212-grades/tests/t02.PNG()
-[Link to the Terminal Window Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-gabriel-ajibade/blob/master/app212-grades/tests/t03.txt)
+
+![Test Stage 2](https://github.com/BNU-CO452/bluej-apps21-gabriel-ajibade/blob/master/app212-grades/tests/t02.PNG)
+
+[Link to the Terminal Window Tests Stage 3](https://github.com/BNU-CO452/bluej-apps21-gabriel-ajibade/blob/master/app212-grades/tests/t03.txt)
+
 ![Data Validation Testing 1](https://github.com/BNU-CO452/bluej-apps21-gabriel-ajibade/blob/master/app212-grades/tests/t03.PNG)
+
 ![Data Validation Testing 2](https://github.com/BNU-CO452/bluej-apps21-gabriel-ajibade/blob/master/app212-grades/tests/t04.PNG)
 
 ## Evaluation
