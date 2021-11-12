@@ -43,9 +43,8 @@ Marks are always whole numbers and they can be converted into grades using the f
 2. Print out an enrolment list for a course.
 
 ## Design
-*To be replaced by the student*
 
-![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app213-grades/tests/app213-03.jpg)
+![Class Diagram](https://github.com/BNU-CO452/bluej-apps21-gabriel-ajibade/blob/master/app212-grades/tests/01.PNG)
 
 ## Testing Stage 1
 
@@ -85,18 +84,21 @@ Code needs to be added to:-
 The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
 
-<em>To be added by the student</em>
-
-[Link to the Terminal Window Tests Stage 1]()     
-[Link to the Terminal Window Tests Stage 2]()
+[Link to the Terminal Window Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-gabriel-ajibade/blob/master/app212-grades/tests/t01.txt)
+![Test Stage 1](https://github.com/BNU-CO452/bluej-apps21-gabriel-ajibade/blob/master/app212-grades/tests/t01.PNG)
+[Link to the Terminal Window Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-gabriel-ajibade/blob/master/app212-grades/tests/t02.txt)
+![Test Stage 2]https://github.com/BNU-CO452/bluej-apps21-gabriel-ajibade/blob/master/app212-grades/tests/t02.PNG()
+[Link to the Terminal Window Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-gabriel-ajibade/blob/master/app212-grades/tests/t03.txt)
+![Data Validation Testing 1](https://github.com/BNU-CO452/bluej-apps21-gabriel-ajibade/blob/master/app212-grades/tests/t03.PNG)
+![Data Validation Testing 2](https://github.com/BNU-CO452/bluej-apps21-gabriel-ajibade/blob/master/app212-grades/tests/t04.PNG)
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. Add flexibility to add more courses for special cases.
+2. improve printing structure.
+3. set course bonus marks to be awarded
+4. Add multiple courses
+5. generate transcript of whole course.
